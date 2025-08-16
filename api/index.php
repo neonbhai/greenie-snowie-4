@@ -35,7 +35,7 @@
         <p class='s4 white inline change-season pointer'>Check Out Snowie</p>
     ";
     $pagecontent["greenie"]["introduction"] = "Introducing Greenie - your go-to for all things garden and lawn! Since our start in early 2021 as a local landscaping service in midtown Toronto, we've tackled everything that was thrown at us. What sets us apart? We're committed to quality and affordability, ensuring everyone can enjoy a beautiful outdoor space no matter what. Think of us as your property's superheroes, licensed exterminators by the Ministry of Environment, dedicated to delivering top-notch service every time.";
-    $pagecontent["greenie"]["introduction-image"] = "$sitelink/assets/greenie/gallery/3-min.jpg";
+    $pagecontent["greenie"]["introduction-image"] = "$sitelink/public/assets/greenie/gallery/3-min.jpg";
     
     $pagecontent["greenie"]["customize-title"] = "Customize With <font class='accent'>Greenie</font>";
     $pagecontent["greenie"]["customize"] = "At Greenie, we're all about delivering top-notch quality without breaking the bank! We know
@@ -44,8 +44,8 @@ our subscribed clients. Whether it's a unique one-time job or a recurring servic
 your back! And guess what? We're also price matching so you won't find a better deal
 anywhere else!";
 
-    $pagecontent["greenie"]["service"] = "$sitelink/assets/greenie/gallery/5-min.jpg";
-    $pagecontent["greenie"]["contact"] = "$sitelink/assets/greenie/gallery/10-min.jpg";
+    $pagecontent["greenie"]["service"] = "$sitelink/public/assets/greenie/gallery/5-min.jpg";
+    $pagecontent["greenie"]["contact"] = "$sitelink/public/assets/greenie/gallery/10-min.jpg";
 
     $pagecontent["greenie"]["ifleaf"] = "<img src='$sitelink/assets/greenie/leafs.png' alt='' class='leaf-above'>";
     $pagecontent["greenie"]["ifleafi"] = "ı";
@@ -297,7 +297,7 @@ anywhere else!";
         <p class='s4 white inline change-season pointer'>Check Out Greenie</p>
     ";
     $pagecontent["snowie"]["introduction"] = "Introducing Snowie - your ultimate snow removal hero! Since our debut in early 2021 in midtown Toronto, we've conquered every snowflake and blizzard that came our way. What makes us stand out? Our mix of quality and affordability, making sure everyone can enjoy a snow-free property during the harsh Canadian winter. Picture us as property's superheroes, always on standby and dedicated to delivering top-notch service every single time. With Snowie, say goodbye to winter worries!";
-    $pagecontent["snowie"]["introduction-image"] = "$sitelink/assets/snowie/gallery/2-min.jpg";
+    $pagecontent["snowie"]["introduction-image"] = "$sitelink/public/assets/snowie/gallery/2-min.jpg";
 
     $pagecontent["snowie"]["customize-title"] = "Beat Winter With <font class='accent'>Snowie</font>";
     $pagecontent["snowie"]["customize"] = "At Snowie, we're all about delivering top-notch quality without breaking the bank!
@@ -306,8 +306,8 @@ customizable options and services to our clients. Whether it's special ice melte
 or clearing snow from cars, Snowie's got your back! And guess what? We're also
 price matching so you won't find a better deal anywhere else!";
 
-    $pagecontent["snowie"]["service"] = "$sitelink/assets/snowie/gallery/1-min.jpg";
-    $pagecontent["snowie"]["contact"] = "$sitelink/assets/snowie/gallery/2-min.jpg";
+    $pagecontent["snowie"]["service"] = "$sitelink/public/assets/snowie/gallery/1-min.jpg";
+    $pagecontent["snowie"]["contact"] = "$sitelink/public/assets/snowie/gallery/2-min.jpg";
     
 
 
@@ -546,7 +546,7 @@ price matching so you won't find a better deal anywhere else!";
     </menu>
     <main>
         <header>
-            <img src="<?=$sitelink?>/assets/<?=$page?>/gallery/1-min.jpg" alt="" class="bg header-anim">
+            <img src="<?=$sitelink?>/public/assets/<?=$page?>/gallery/1-min.jpg" alt="" class="bg header-anim">
             <div class="header-center">
                 <h1 class="white center s0 line-3 bold">Green Or Snow<br>We'll Be There!</h1>
 
@@ -567,7 +567,7 @@ price matching so you won't find a better deal anywhere else!";
                 </div>
                 <div class="split-in">
                     <div class="square-img">
-                        <img src="<?=$sitelink?>/assets/<?=$page?>/gallery/<?=$pagecontent["$page"]["randomized"]?>-min.jpg" alt="" class="square-in">
+                        <img src="<?=$sitelink?>/public/assets/<?=$page?>/gallery/<?=$pagecontent["$page"]["randomized"]?>-min.jpg" alt="" class="square-in">
                     </div>
                 </div>
             </div>
@@ -733,7 +733,7 @@ price matching so you won't find a better deal anywhere else!";
                 ni = index + 1;
                 if(index == 0) {exclass = "experience-1";}
                 else {exclass = "";}
-                $(".experiences-grid").append("<div class='experience-in inline' id='"+exclass+"'><img src='<?=$sitelink?>/assets/"+page+"/gallery/"+ni+"-min.jpg?v=1' alt='Experience image of "+exp+" on greeniesnowie.com' class='experience-img'><p class='s3 white over-experience center'>"+exp+"</p></div>");
+                $(".experiences-grid").append("<div class='experience-in inline' id='"+exclass+"'><img src='<?=$sitelink?>/public/assets/"+page+"/gallery/"+ni+"-min.jpg?v=1' alt='Experience image of "+exp+" on greeniesnowie.com' class='experience-img'><p class='s3 white over-experience center'>"+exp+"</p></div>");
             });
         }
 
@@ -928,7 +928,7 @@ price matching so you won't find a better deal anywhere else!";
                     activeHeader++;
                     if (activeHeader > 3) {activeHeader = 1;}
                     if(!$(".bg").hasClass("header-anim")) {$(".bg").addClass("header-anim");}
-                    $("header .bg").attr("src", "<?=$sitelink?>/assets/"+page+"/gallery/"+activeHeader+"-min.jpg");
+                    $("header .bg").attr("src", "<?=$sitelink?>/public/assets/"+page+"/gallery/"+activeHeader+"-min.jpg");
                 }
                 else {timertime += 500;}
             }, 500);
@@ -945,7 +945,7 @@ price matching so you won't find a better deal anywhere else!";
             //Welcome
             $(".welcome-text").html(getarr["introduction"]);
             $("#welcome .square-in").attr("src", getarr["introduction-image"]);
-            $("#welcome .square-in").attr("src", "<?=$sitelink?>/assets/"+page+"/gallery/"+getarr['randomized']+"-min.jpg");
+            $("#welcome .square-in").attr("src", "<?=$sitelink?>/public/assets/"+page+"/gallery/"+getarr['randomized']+"-min.jpg");
             $(".alter-title").text(title);
 
             //Experience
@@ -962,7 +962,7 @@ price matching so you won't find a better deal anywhere else!";
             $("#seasonal-se").text(getarr["seasonal"]);
 
             //Contact
-            $(".contact-cover").attr("src", "<?=$sitelink?>/assets/"+page+"/gallery/"+getarr['randomized-2']+"-min.jpg");
+            $(".contact-cover").attr("src", "<?=$sitelink?>/public/assets/"+page+"/gallery/"+getarr['randomized-2']+"-min.jpg");
             //Footer
             $(".footer-logo").attr("src", "<?=$sitelink?>/assets/logo/"+getarr["textlogo"]+".png?v=1.003");
         }

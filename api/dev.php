@@ -20,7 +20,7 @@
         <p class='s4 white inline change-season pointer'>Check Out Snowie</p>
     ";
     $pagecontent["greenie"]["introduction"] = "Introducing Greenie - your go-to for all things garden and lawn! Since our start in early 2021 as a local landscaping service in midtown Toronto, we've tackled everything that was thrown at us. What sets us apart? We're committed to quality and affordability, ensuring everyone can enjoy a beautiful outdoor space no matter what. Think of us as your property's superheroes, licensed exterminators by the Ministry of Environment, dedicated to delivering top-notch service every time.";
-    $pagecontent["greenie"]["introduction-image"] = "https://greeniesnowie.com/assets/greenie/gallery/3-min.jpg";
+    $pagecontent["greenie"]["introduction-image"] = "https://greeniesnowie.com/public/assets/greenie/gallery/3-min.jpg";
     
     $pagecontent["greenie"]["customize-title"] = "Customize With <font class='accent'>Greenie</font>";
     $pagecontent["greenie"]["customize"] = "At Greenie, we're all about delivering top-notch quality without breaking the bank! We know
@@ -29,8 +29,8 @@ our subscribed clients. Whether it's a unique one-time job or a recurring servic
 your back! And guess what? We're also price matching so you won't find a better deal
 anywhere else!";
 
-    $pagecontent["greenie"]["service"] = "https://greeniesnowie.com/assets/greenie/gallery/5-min.jpg";
-    $pagecontent["greenie"]["contact"] = "https://greeniesnowie.com/assets/greenie/gallery/10-min.jpg";
+    $pagecontent["greenie"]["service"] = "https://greeniesnowie.com/public/assets/greenie/gallery/5-min.jpg";
+    $pagecontent["greenie"]["contact"] = "https://greeniesnowie.com/public/assets/greenie/gallery/10-min.jpg";
 
     $pagecontent["greenie"]["ifleaf"] = "<img src='https://greeniesnowie.com/assets/greenie/leafs.png' alt='' class='leaf-above'>";
     $pagecontent["greenie"]["ifleafi"] = "ı";
@@ -706,7 +706,7 @@ price matching so you won't find a better deal anywhere else!";
                 ni = index + 1;
                 if(index == 0) {exclass = "experience-1";}
                 else {exclass = "";}
-                $(".experiences-grid").append("<div class='experience-in inline' id='"+exclass+"'><img src='https://greeniesnowie.com/assets/"+page+"/gallery/"+ni+"-min.jpg?v=1' alt='Experience image of "+exp+" on greeniesnowie.com' class='experience-img'><p class='s3 white over-experience center'>"+exp+"</p></div>");
+                $(".experiences-grid").append("<div class='experience-in inline' id='"+exclass+"'><img src='https://greeniesnowie.com/public/assets/"+page+"/gallery/"+ni+"-min.jpg?v=1' alt='Experience image of "+exp+" on greeniesnowie.com' class='experience-img'><p class='s3 white over-experience center'>"+exp+"</p></div>");
             });
         }
 
@@ -886,7 +886,7 @@ price matching so you won't find a better deal anywhere else!";
                     activeHeader++;
                     if (activeHeader > 3) {activeHeader = 1;}
                     if(!$(".bg").hasClass("header-anim")) {$(".bg").addClass("header-anim");}
-                    $("header .bg").attr("src", "https://greeniesnowie.com/assets/"+page+"/gallery/"+activeHeader+"-min.jpg");
+                    $("header .bg").attr("src", "https://greeniesnowie.com/public/assets/"+page+"/gallery/"+activeHeader+"-min.jpg");
                 }
                 else {timertime += 500;}
             }, 500);
@@ -903,7 +903,7 @@ price matching so you won't find a better deal anywhere else!";
             //Welcome
             $(".welcome-text").html(getarr["introduction"]);
             $("#welcome .square-in").attr("src", getarr["introduction-image"]);
-            $("#welcome .square-in").attr("src", "https://greeniesnowie.com/assets/"+page+"/gallery/"+getarr['randomized']+"-min.jpg");
+            $("#welcome .square-in").attr("src", "https://greeniesnowie.com/public/assets/"+page+"/gallery/"+getarr['randomized']+"-min.jpg");
             $(".alter-title").text(title);
 
             //Experience
@@ -920,7 +920,7 @@ price matching so you won't find a better deal anywhere else!";
             $("#seasonal-se").text(getarr["seasonal"]);
 
             //Contact
-            $(".contact-cover").attr("src", "https://greeniesnowie.com/assets/"+page+"/gallery/"+getarr['randomized-2']+"-min.jpg");
+            $(".contact-cover").attr("src", "https://greeniesnowie.com/public/assets/"+page+"/gallery/"+getarr['randomized-2']+"-min.jpg");
             //Footer
             $(".footer-logo").attr("src", "https://greeniesnowie.com/assets/logo/"+getarr["textlogo"]+".png?v=1");
         }
